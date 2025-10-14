@@ -1,38 +1,94 @@
-.App {
-  text-align: center;
-}
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.app-container {
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: flex-start;
+  padding-top: 60px;
+  background: linear-gradient(135deg, #e2d4ff, #d6f5ff);
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.table-card {
+  background: #ffffffcc;
+  backdrop-filter: blur(12px);
+  border: 2px solid #d8cfff;
+  width: 70%;
+  border-radius: 18px;
+  box-shadow: 0 4px 20px rgba(171, 154, 255, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.table-card:hover {
+  transform: translateY(-4px);
+}
+
+
+.titulo {
+  color: #7b5eff;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: center;
+  text-shadow: 1px 1px 3px rgba(120, 100, 255, 0.2);
+}
+
+
+.tabla-personalizada {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffffd9;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Encabezado */
+.tabla-personalizada thead {
+  background: #ede6ff;
+}
+
+.tabla-personalizada thead th {
+  color: #6c4fff; /* 💜 Morado fuerte */
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 14px;
+  border-bottom: 2px solid #dcd6ff;
+}
+
+/* Celdas del cuerpo */
+.tabla-personalizada td {
+  padding: 12px;
+  font-size: 16px;
+  color: #7a6ad9; /* 💜 Morado clarito */
+  border-bottom: 1px solid #e5e5ff;
+}
+
+/* Filas */
+.tabla-personalizada tbody tr:nth-child(even) {
+  background-color: #f7faff;
+}
+
+.tabla-personalizada tbody tr:hover {
+  background-color: #f0f4ff;
+  transition: background 0.3s ease;
+}
+
+/* 💜 Botón borrar */
+.boton-borrar {
+  background: linear-gradient(135deg, #c2afff, #a0bfff);
+  border: none;
+  border-radius: 10px;
   color: white;
+  font-weight: bold;
+  transition: all 0.25s ease;
+  padding: 6px 12px;
+  font-size: 14px;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.boton-borrar:hover {
+  background: linear-gradient(135deg, #7b5eff, #9acbff);
+  transform: scale(1.1);
+  box-shadow: 0 0 8px rgba(123, 94, 255, 0.3);
 }
